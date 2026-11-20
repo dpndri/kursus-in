@@ -200,9 +200,7 @@ go test -v ./...
 
 ## Tim Pengembang
 
-Proyek ini disusun untuk memenuhi Tugas Besar Mata Kuliah **Algoritma dan Pemrograman 2**:
+Proyek ini dikembangkan oleh:
 
-| Nama | NIM |
-| :--- | :--- |
-| **Muhammad Irgie Dapiandri** | - |
-| **Angga Yudhistira** | - |
+- **Muhammad Irgie Dapiandri** ([@dpndri](https://github.com/dpndri))
+- **Angga Yudhistira**
